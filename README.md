@@ -1,6 +1,6 @@
 # 🦷 Site Web Dr Serge Chaussé - Version 2.0
 
-Site web moderne et professionnel pour **Dr Serge Chaussé**, dentiste travailleur autonome et formateur international en implantologie.
+Site web moderne et professionnel pour **Dr Serge Chaussé**, dentiste travailleur autonome.
 
 ## ✨ Caractéristiques
 
@@ -16,11 +16,10 @@ Site web moderne et professionnel pour **Dr Serge Chaussé**, dentiste travaille
 2. **À propos** - Parcours, philosophie, entrevue vidéo
 3. **Certifications** - Formation académique, 2000h+ éducation continue
 4. **Services cliniques** - Implants, CEREC, orthodontie, laser, etc.
-5. **Formation/Tutorat** - Cours hands-on, Trinon, République Dominicaine
-6. **Emplacements** - 2 bureaux (Montréal + St-Jean-sur-Richelieu)
-7. **Ma vie, mes passions** - Famille, plongée, aventures
-8. **Témoignages** - Lien RateMDs, cas avant/après
-9. **Contact** - Formulaire + coordonnées
+5. **Emplacements** - 2 bureaux (Montréal + St-Jean-sur-Richelieu)
+6. **Ma vie, mes passions** - Famille, plongée, aventures
+7. **Témoignages** - Lien RateMDs, cas avant/après
+8. **Contact** - Formulaire + coordonnées
 
 ## 🎬 Vidéos intégrées
 
@@ -28,8 +27,6 @@ Site web moderne et professionnel pour **Dr Serge Chaussé**, dentiste travaille
 |-------|---------|
 | Vidéo publicitaire | Hero (Accueil) |
 | Entrevue implantologie | À propos |
-| Cours Rép. Dominicaine | Formation |
-| Formation implant | Formation |
 | Plongée famille #1 | Ma vie |
 | Plongée famille #2 | Ma vie |
 

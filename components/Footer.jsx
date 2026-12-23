@@ -21,7 +21,7 @@ export default function Footer() {
         <div className="grid md:grid-cols-4 gap-8 mb-12">
           <div className="md:col-span-2">
             <h3 className="font-display text-2xl mb-4">Dr Serge Chaussé</h3>
-            <p className="text-white/60 mb-4">Dentiste avec plus de 40 ans d'expérience et formateur international en implantologie.</p>
+            <p className="text-white/60 mb-4">DMD, dentiste généraliste avec plus de 40 ans d'expérience.</p>
             <p className="text-white/60 text-sm mb-6">« J'ai enfin trouvé mon dentiste! »</p>
             <div className="flex space-x-4">
               {socialLinks.map((social) => (
@@ -38,7 +38,6 @@ export default function Footer() {
             <ul className="space-y-2 text-white/60 text-sm">
               <li><a href="/apropos" className="hover:text-white">À propos</a></li>
               <li><a href="/services" className="hover:text-white">Services</a></li>
-              <li><a href="/formation" className="hover:text-white">Formation</a></li>
               <li><a href="/avantapres" className="hover:text-white">Avant Après</a></li>
               <li><a href="/#emplacements" className="hover:text-white">Emplacements</a></li>
               <li><a href="/ma-vie" className="hover:text-white">Ma vie</a></li>
@@ -51,10 +50,6 @@ export default function Footer() {
             <ul className="space-y-2 text-white/60 text-sm">
               <li><a href="tel:5145214141" className="hover:text-white">📞 514.521.4141</a></li>
               <li><a href="mailto:schausse@dentiste.com" className="hover:text-white">📧 schausse@dentiste.com</a></li>
-              <li className="pt-2">
-                <a href="https://www.implantologycourses.com/" target="_blank" rel="noopener noreferrer"
-                  className="text-accent-400 hover:text-accent-300">Cours Hands-on à l'international</a>
-              </li>
             </ul>
             <p className="text-white/40 text-xs mt-6">
               Site exploité par{' '}

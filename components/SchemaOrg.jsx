@@ -15,12 +15,12 @@ export function SchemaDentiste() {
         "@id": "https://www.dentiste.com/#docteur",
         "name": "Dr Serge Chaussé",
         "alternateName": "Serge Chaussé DMD",
-        "description": "Dentiste chirurgien spécialisé en implantologie et formateur international depuis 1984 à Montréal.",
+        "description": "Dentiste généraliste depuis 1984 à Montréal.",
         "image": "https://www.dentiste.com/images/portrait-principal.jpg",
         "url": "https://www.dentiste.com",
         "telephone": "+15145214141",
         "email": "schausse@dentiste.com",
-        "jobTitle": "Chirurgien dentiste & Formateur en implantologie",
+        "jobTitle": "Chirurgien dentiste",
         "alumniOf": {
           "@type": "EducationalOrganization",
           "name": "Université de Montréal",
@@ -190,8 +190,8 @@ export function SchemaDentiste() {
         "@type": "WebSite",
         "@id": "https://www.dentiste.com/#website",
         "url": "https://www.dentiste.com",
-        "name": "Dr Serge Chaussé — Dentiste & Formateur",
-        "description": "Site officiel du Dr Serge Chaussé, dentiste chirurgien et formateur international en implantologie à Montréal.",
+        "name": "Dr Serge Chaussé — Chirurgien dentiste",
+        "description": "Site officiel du Dr Serge Chaussé, dentiste généraliste à Montréal.",
         "inLanguage": "fr-CA",
         "publisher": { "@id": "https://www.dentiste.com/#docteur" },
         "potentialAction": {
@@ -206,39 +206,6 @@ export function SchemaDentiste() {
     ]
   }
 
-  return (
-    <script
-      type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
-    />
-  )
-}
-
-// ── SCHEMA PAGE FORMATION (à ajouter dans app/formation/page.jsx) ──
-export function SchemaFormation() {
-  const schema = {
-    "@context": "https://schema.org",
-    "@type": "Course",
-    "name": "Formation en implantologie dentaire — Dr Serge Chaussé",
-    "description": "Formation hands-on en chirurgie implantaire avec le Dr Serge Chaussé. Tutorat personnalisé, cours en République Dominicaine.",
-    "provider": {
-      "@type": "Person",
-      "name": "Dr Serge Chaussé",
-      "url": "https://www.dentiste.com"
-    },
-    "educationalLevel": "Professionnel",
-    "inLanguage": "fr",
-    "url": "https://www.dentiste.com/formation",
-    "offers": {
-      "@type": "Offer",
-      "availability": "https://schema.org/InStock",
-      "priceCurrency": "CAD",
-      "seller": {
-        "@type": "Person",
-        "name": "Dr Serge Chaussé"
-      }
-    }
-  }
   return (
     <script
       type="application/ld+json"
@@ -275,14 +242,6 @@ export function SchemaFAQ() {
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "L'All-on-4 est une technique de réhabilitation dentaire complète utilisant seulement 4 implants pour supporter une prothèse fixe complète. Le Dr Chaussé est certifié par le Dr Paulo Malo, inventeur de cette technique."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Le Dr Chaussé offre-t-il de la formation en implantologie?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Oui, le Dr Chaussé est formateur international depuis plus de 17 ans. Il offre des cours hands-on personnalisés, participe aux formations Trinon en Allemagne et organise des cours en République Dominicaine."
         }
       }
     ]
