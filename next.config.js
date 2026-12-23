@@ -34,6 +34,7 @@ const nextConfig = {
       { source: '/a-propos.html', destination: '/apropos', permanent: true },
       { source: '/en/about-us.html', destination: '/apropos', permanent: true },
       { source: '/en/team.html', destination: '/apropos', permanent: true },
+      { source: '/formation', destination: '/apropos', permanent: true },
       { source: '/enseignement-tutorat.html', destination: '/apropos', permanent: true },
       { source: '/en/teaching-tutoring.html', destination: '/apropos', permanent: true },
       { source: '/certifications-dentaires.html', destination: '/apropos', permanent: true },

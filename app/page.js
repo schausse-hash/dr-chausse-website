@@ -37,10 +37,9 @@ function Hero() {
             <p className="text-xl text-white/80 max-w-lg">
               Chirurgien dentiste, services d'orthodontie, d'implantologie, de dentisterie esthétique et d'esthétique du visage.
             </p>
-            <div className="grid grid-cols-3 gap-6 pt-8 border-t border-white/20">
+            <div className="grid grid-cols-2 gap-6 pt-8 border-t border-white/20">
               <div><div className="font-display text-3xl text-accent-400">40+</div><div className="text-sm text-white/60">Années d'expérience</div></div>
               <div><div className="font-display text-3xl text-accent-400">2000+</div><div className="text-sm text-white/60">Heures de formation</div></div>
-              <div><div className="font-display text-3xl text-accent-400">17+</div><div className="text-sm text-white/60">Ans formateur</div></div>
             </div>
           </div>
 
@@ -69,8 +68,6 @@ function Hero() {
 // CERTIFICATIONS
 
 // SERVICES
-
-// FORMATION
 
 // EMPLACEMENTS
 function Emplacements() {
@@ -322,7 +319,6 @@ function Contact() {
               className="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-dental-500 focus:border-transparent outline-none bg-white">
               <option value="">Sujet de votre message</option>
               <option value="rdv">Demande de rendez-vous</option>
-              <option value="formation">Formation / Tutorat</option>
               <option value="info">Demande d'information</option>
               <option value="autre">Autre</option>
             </select>

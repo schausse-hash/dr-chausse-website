@@ -29,10 +29,10 @@ export const metadata = {
   // ── Identité de base ──
   metadataBase: new URL('https://www.dentiste.com'),
   title: {
-    default: 'Dr Serge Chaussé | Dentiste & Formateur en Implantologie — Montréal',
+    default: 'Dr Serge Chaussé | Chirurgien dentiste — Montréal',
     template: '%s | Dr Serge Chaussé — Dentiste Montréal',
   },
-  description: 'Dr Serge Chaussé, chirurgien dentiste depuis 1984 à Montréal. Spécialiste implants dentaires, CEREC 3D, All-on-4, orthodontie. Formateur international. Consultation gratuite.',
+  description: 'Dr Serge Chaussé, dentiste généraliste depuis 1984 à Montréal. Services d\'implants dentaires, de CEREC 3D, d\'All-on-4 et d\'orthodontie. Consultation gratuite.',
   keywords: [
     'dentiste Montréal',
     'chirurgien dentiste Montréal',
@@ -42,7 +42,6 @@ export const metadata = {
     'All-on-4 Montréal',
     'orthodontie Montréal',
     'dentiste Plateau Mont-Royal',
-    'formateur implantologie',
     'dentiste Saint-Jean-sur-Richelieu',
     'dentiste Rosemont Montréal',
     'dentiste Longueuil',
@@ -64,15 +63,15 @@ export const metadata = {
     type: 'website',
     locale: 'fr_CA',
     url: 'https://www.dentiste.com',
-    siteName: 'Dr Serge Chaussé — Dentiste & Formateur',
-    title: 'Dr Serge Chaussé | Dentiste & Formateur en Implantologie — Montréal',
-    description: 'Chirurgien dentiste depuis 1984 à Montréal. Implants, CEREC, All-on-4, orthodontie. Formateur international. Consultation gratuite!',
+    siteName: 'Dr Serge Chaussé — Chirurgien dentiste',
+    title: 'Dr Serge Chaussé | Chirurgien dentiste — Montréal',
+    description: 'Dentiste généraliste depuis 1984 à Montréal. Services d\'implants dentaires, de CEREC, d\'All-on-4 et d\'orthodontie. Consultation gratuite!',
     images: [
       {
         url: '/images/og-image.jpg',   // Crée une image 1200×630px avec photo + logo
         width: 1200,
         height: 630,
-        alt: 'Dr Serge Chaussé — Dentiste & Formateur Montréal',
+        alt: 'Dr Serge Chaussé — Chirurgien dentiste, Montréal',
         type: 'image/jpeg',
       },
     ],
@@ -83,8 +82,8 @@ export const metadata = {
     card: 'summary_large_image',
     site: '@sergechausse',
     creator: '@sergechausse',
-    title: 'Dr Serge Chaussé | Dentiste & Formateur — Montréal',
-    description: 'Chirurgien dentiste depuis 1984. Implants, CEREC, All-on-4. Formateur international. Consultation gratuite!',
+    title: 'Dr Serge Chaussé | Chirurgien dentiste — Montréal',
+    description: 'Dentiste généraliste depuis 1984. Services d\'implants dentaires, de CEREC et d\'All-on-4. Consultation gratuite!',
     images: ['/images/og-image.jpg'],
   },
 

@@ -1,8 +1,8 @@
 // app/apropos/layout.js
 export const metadata = {
-  title: 'À propos — Dr Serge Chaussé | Dentiste & Formateur Montréal',
-  description: 'Découvrez le parcours du Dr Serge Chaussé, dentiste depuis 1984 à Montréal. Spécialiste en implants dentaires, CEREC, All-on-4. Plus de 42 ans d\'expérience.',
-  keywords: 'Dr Serge Chaussé dentiste, dentiste Montréal Plateau, implants dentaires Montréal, formateur implantologie',
+  title: 'À propos — Dr Serge Chaussé | Chirurgien dentiste Montréal',
+  description: 'Découvrez le parcours du Dr Serge Chaussé, dentiste généraliste depuis 1984 à Montréal. Services d\'implants dentaires, de CEREC et d\'All-on-4. Plus de 42 ans d\'expérience.',
+  keywords: 'Dr Serge Chaussé dentiste, dentiste Montréal Plateau, implants dentaires Montréal',
   alternates: { canonical: 'https://www.dentiste.com/apropos' },
   openGraph: {
     title: 'À propos — Dr Serge Chaussé',

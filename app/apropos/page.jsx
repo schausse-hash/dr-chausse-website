@@ -40,7 +40,7 @@ export default function AProposPage() {
         À propos du Dr Chaussé
       </h1>
       <p className="text-white/70 text-lg">
-        Dentiste, formateur et passionné par l'excellence en soins dentaires depuis 1984.
+        Dentiste passionné par l'excellence en soins dentaires depuis 1984.
       </p>
     </div>
   </div>
@@ -92,7 +92,7 @@ export default function AProposPage() {
         </p>
 
         {/* Stats */}
-        <div className="grid grid-cols-3 gap-4 py-6 border-y border-gray-100">
+        <div className="grid grid-cols-2 gap-4 py-6 border-y border-gray-100">
           <div className="text-center">
             <div className="font-display text-3xl text-dental-600">42+</div>
             <div className="text-xs text-warm-gray mt-1">Années d'expérience</div>
@@ -100,10 +100,6 @@ export default function AProposPage() {
           <div className="text-center">
             <div className="font-display text-3xl text-dental-600">2000+</div>
             <div className="text-xs text-warm-gray mt-1">Heures de formation</div>
-          </div>
-          <div className="text-center">
-            <div className="font-display text-3xl text-dental-600">17+</div>
-            <div className="text-xs text-warm-gray mt-1">Années formateur</div>
           </div>
         </div>
 
@@ -113,7 +109,6 @@ export default function AProposPage() {
             { icon: Heart,         text: 'Approche humaine' },
             { icon: Sparkles,      text: 'Technologies de pointe' },
             { icon: Shield,        text: 'Intégrité & Qualité' },
-            { icon: GraduationCap, text: 'Formateur hands on' },
           ].map((item, i) => (
             <div key={i} className="flex items-center gap-3">
               <div className="w-10 h-10 rounded-full bg-dental-100 flex items-center justify-center shrink-0">
