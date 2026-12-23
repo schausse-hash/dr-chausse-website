@@ -21,7 +21,8 @@ const categoryEmojis = {
   'Prévention': '🩺',
   'Parodontie': '🛡️',
   'Restauration': '🔬',
-  'ATM / Botox': '💉',
+  'ATM': '😣',
+  'Botox': '💉',
   'Médecine du sommeil': '😴',
 }
 

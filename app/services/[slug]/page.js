@@ -33,8 +33,7 @@ const categoryMap = {
   'Orthodontie': ['Orthodontie', 'Invisalign'],
   'Parodontie': ['Parodontie', 'Gencives'],
   'Réhabilitation': ['Réhabilitation', 'Prothèse'],
-  'ATM / Botox': ['Botox', 'ATM', 'Douleur'],
-  'Botox esthétique': ['Botox', 'Esthétique'],
+  'ATM': ['ATM', 'Douleur'],
 }
 
 export default async function ServiceDetailPage({ params }) {
@@ -79,7 +78,7 @@ export default async function ServiceDetailPage({ params }) {
     'Chirurgie': '🏥', 'Implantologie': '🦷', 'Réhabilitation': '👑',
     'Orthodontie': '😊', 'Technologie': '✨', 'Esthétique': '💎',
     'Prévention': '🩺', 'Parodontie': '🛡️', 'Restauration': '🔬',
-    'ATM / Botox': '💉', 'Botox esthétique': '✨', 'Médecine du sommeil': '😴',
+    'ATM': '😣', 'Botox': '💉', 'Médecine du sommeil': '😴',
   }
 
   const content = Array.isArray(service.content)
