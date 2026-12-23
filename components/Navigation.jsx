@@ -3,6 +3,7 @@
 import { useState, useEffect } from 'react'
 import Link from 'next/link'
 import { Menu, X, Facebook, Instagram, Linkedin, Youtube } from 'lucide-react'
+import LogoImplant from './LogoImplant'
 
 const XIcon = ({ className }) => (
   <svg className={className} viewBox="0 0 24 24" fill="currentColor">
@@ -59,17 +60,22 @@ export default function Navigation() {
 
       {/* Barre principale */}
       <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
-        <Link href="/" className="flex flex-col">
-          <span className={`font-display text-xl font-semibold transition-colors ${
+        <Link href="/" className="flex items-center gap-3">
+          <LogoImplant className={`h-12 w-auto shrink-0 transition-colors ${
             isScrolled ? 'text-dental-700' : 'text-white'
-          }`}>Dr Serge Chaussé</span>
-          <span className={`text-xs tracking-widest uppercase transition-colors ${
-            isScrolled ? 'text-warm-gray' : 'text-white/70'
-          }`}>Chirurgien Dentiste</span>
+          }`} />
+          <span className="flex flex-col whitespace-nowrap">
+            <span className={`font-display text-xl font-semibold transition-colors ${
+              isScrolled ? 'text-dental-700' : 'text-white'
+            }`}>Dr Serge Chaussé</span>
+            <span className={`text-xs tracking-widest uppercase transition-colors ${
+              isScrolled ? 'text-warm-gray' : 'text-white/70'
+            }`}>Chirurgien Dentiste</span>
+          </span>
         </Link>
 
         {/* Desktop */}
-        <div className="hidden lg:flex items-center space-x-6">
+        <div className="hidden min-[1140px]:flex items-center space-x-4 xl:space-x-6">
           {navLinks.map((link) => (
             <Link key={link.href} href={link.href}
               className={`text-sm font-medium transition-colors ${
@@ -80,7 +86,7 @@ export default function Navigation() {
         </div>
 
         {/* Mobile burger */}
-        <button className="lg:hidden" onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}>
+        <button className="min-[1140px]:hidden" onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}>
           {isMobileMenuOpen
             ? <X className={`w-6 h-6 ${isScrolled ? 'text-charcoal' : 'text-white'}`} />
             : <Menu className={`w-6 h-6 ${isScrolled ? 'text-charcoal' : 'text-white'}`} />
@@ -90,7 +96,7 @@ export default function Navigation() {
 
       {/* Menu mobile */}
       {isMobileMenuOpen && (
-        <div className="lg:hidden absolute top-full left-0 right-0 bg-white shadow-xl">
+        <div className="min-[1140px]:hidden absolute top-full left-0 right-0 bg-white shadow-xl">
           <div className="px-6 py-8 space-y-4">
             {navLinks.map((link) => (
               <Link key={link.href} href={link.href}
