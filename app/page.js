@@ -35,7 +35,7 @@ function Hero() {
               Votre sourire,<br /><span className="text-accent-400">mon expertise</span>
             </h1>
             <p className="text-xl text-white/80 max-w-lg">
-              Chirurgien dentiste, services d'orthodontie, d'implantologie, de dentisterie esthétique, d'esthétique et de régénération du visage.
+              Chirurgien dentiste, services d'orthodontie, d'implantologie, de dentisterie esthétique et d'esthétique du visage.
             </p>
             <div className="grid grid-cols-3 gap-6 pt-8 border-t border-white/20">
               <div><div className="font-display text-3xl text-accent-400">40+</div><div className="text-sm text-white/60">Années d'expérience</div></div>
